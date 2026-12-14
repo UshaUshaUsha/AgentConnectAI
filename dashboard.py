@@ -2,7 +2,7 @@
 import streamlit as st
 import requests
 
-API = "http://127.0.0.1:8000"
+API = "https://agentconnectai-j8sc.onrender.com"
 
 st.set_page_config(
     page_title="AgentConnect AI",
